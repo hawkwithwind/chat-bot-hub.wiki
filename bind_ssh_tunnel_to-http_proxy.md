@@ -1,17 +1,17 @@
-0. ssh tunnel 
+1. ssh tunnel 
 
 ```
 ssh -D localport remote_host
 ```
 
-0. polipo
+1. polipo
 
 ```
 # on unbuntu
 sudo apt-get install polipo
 ```
 
-0. edit polipo config
+1. edit polipo config
 ```
 # This file only needs to list configuration variables that deviate
 # from the default values.  See /usr/share/doc/polipo/examples/config.sample
@@ -33,7 +33,7 @@ serverSlots = 16
 serverSlots1 = 32
 ```
 
-0. http_proxy and https_proxy
+1. http_proxy and https_proxy
 
 ```
 # polipo port is 8123
