@@ -11,7 +11,10 @@ ssh -D localport remote_host
 sudo apt-get install polipo
 ```
 
-3. edit polipo config
+3. edit polipo config and restart
+
+the config file path is ```/etc/polipo/config```
+
 ```
 # This file only needs to list configuration variables that deviate
 # from the default values.  See /usr/share/doc/polipo/examples/config.sample
@@ -31,6 +34,10 @@ objectHighMark = 16384
 serverMaxSlots = 64
 serverSlots = 16
 serverSlots1 = 32
+```
+then restart polipo
+```
+sudo service polipo restart
 ```
 
 4. http_proxy and https_proxy
