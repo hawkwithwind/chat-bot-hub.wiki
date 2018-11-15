@@ -4,14 +4,14 @@
 ssh -D localport remote_host
 ```
 
-1. polipo
+2. polipo
 
 ```
 # on unbuntu
 sudo apt-get install polipo
 ```
 
-1. edit polipo config
+3. edit polipo config
 ```
 # This file only needs to list configuration variables that deviate
 # from the default values.  See /usr/share/doc/polipo/examples/config.sample
@@ -33,7 +33,7 @@ serverSlots = 16
 serverSlots1 = 32
 ```
 
-1. http_proxy and https_proxy
+4. http_proxy and https_proxy
 
 ```
 # polipo port is 8123
