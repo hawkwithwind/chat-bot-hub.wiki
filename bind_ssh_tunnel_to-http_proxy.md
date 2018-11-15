@@ -1,17 +1,17 @@
-1. ssh tunnel 
+## ssh tunnel 
 
 ```
 ssh -D localport remote_host
 ```
 
-2. polipo
+## polipo
 
 ```
 # on unbuntu
 sudo apt-get install polipo
 ```
 
-3. edit polipo config and restart
+## edit polipo config and restart
 
 the config file path is ```/etc/polipo/config```
 
@@ -40,7 +40,7 @@ then restart polipo
 sudo service polipo restart
 ```
 
-4. http_proxy and https_proxy
+## http_proxy and https_proxy
 
 ```
 # polipo port is 8123
