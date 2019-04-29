@@ -11,6 +11,28 @@
 4. 服务器收取到jwt后，若发现改账号为子账号类型，会请求account的鉴权地址，携带jwt metadata，以及此次请求资源的动作和内容。
 5. account鉴权地址返回200，则授权通过；其他状态码，则授权失败。
 
+# account 子账号授权接口
+```
+地址 chathub/sdktoken/child
+方法 POST application/json
+HEADER X-AUTHORIZE: ...
+       X-CLIENT-TYPE: sdk
+参数 
+{
+  "expireAt": "2029-01-01T00:00:00Z", //default 7 days later
+  "metadata": "{json string define by account expansion}",
+  "authUrl": "http://host:port/path...", // auth url, currently didn't consider security, 
+                                         // keep all nodes in same  intranet is ok.
+}
+
+返回
+{
+  "token":        tokenString,
+  "refreshToken": refreshToken,
+  "expireAt":     "2029-01-01T00:00:00Z"
+}
+```
+
 # account 鉴权接口
 ```
 地址 host:port/account/customize/auth/path
