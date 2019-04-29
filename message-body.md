@@ -15,7 +15,7 @@
   "groupId": "wxid_...",
   "content": "...",
   "msgSource": {                      // for private msg, no msgSource block
-    "atUseListr": ["wxid_...", ...]
+    "atUseList": ["wxid_...", ...]    // there maybe other fields in msgSource block, you can ignore those
   }
 }
 ```
