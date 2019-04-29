@@ -3,7 +3,7 @@
 {
   "fromUser": "wxid_...",
   "toUser": "wxid_...",
-  "groupId": "wxid_..."
+  "groupId": "wxid_..."  // for private msg, groupId == ""
 }
 ```
 
@@ -14,7 +14,7 @@
   "toUser": "wxid_...",
   "groupId": "wxid_...",
   "content": "...",
-  "msgSource": {
+  "msgSource": {                      // for private msg, no msgSource block
     "atUseListr": ["wxid_...", ...]
   }
 }
