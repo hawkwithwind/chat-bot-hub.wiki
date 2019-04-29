@@ -46,7 +46,7 @@
 
 当禁止访问时，HTTP 响应体中的code和message将会返回给客户端，方便理解和排查问题。
 ```
-#　sub/unsub
+# sub/unsub
 需要在长连接中进行sub/unsub，这样服务器可以识别客户端。（这样可以允许一个key多端登录）
 
 可以在一个请求中同时进行批量sub/unsub。
