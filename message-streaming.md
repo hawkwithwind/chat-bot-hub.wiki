@@ -96,4 +96,20 @@ HEADER X-AUTHORIZE: ...
 }
 ```
 
+# 服务架构
+```
+                               multi grpc tunnels            multi chathub servers
+           +---------------+                                +-----------------------------+
+           |               | <----streaming grpc tunnel---> |  map[streamId]{             |
+           |    multi      |                                |    streaming tunnel {       |
+           |  streaming    |                                |       bots: []              |
+           |   servers     |                                |  }                          |
+           |               |                                |  <- go tunnel <- chathub    |
+           +---------------+                                +-----------------------------+
+                  |
+                  v
+           +-------------------+ 
+           | Socket.io server  |
+           +-------------------+ 
+```
 
