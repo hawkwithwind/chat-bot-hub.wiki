@@ -40,11 +40,11 @@ HEADER X-AUTHORIZE: ...
 传入参数
 {
   "metadata": {...},
-  "resource": {
-      "action": "...", // 目前只有message-streaming
-      "bots": [
+  "resources": [      
           { 
               "botId": "bot001",
+              "resourceType": "message", //message, moment
+              "actionType": "sub", // sub, unsub 对于授权，只需要验证sub
               "chatusers": ["..."], //chatuser wxids
               "chatgroups": ["..."], //chatgroup wxids "...@chatroom"
            }, {
@@ -52,8 +52,7 @@ HEADER X-AUTHORIZE: ...
               "chatusers": ["..."], //chatuser wxids
               "chatgroups": ["..."], //chatgroup wxids "...@chatroom"
            }
-      ]
-  }
+  ]
 }
 返回code
 403  禁止方法
