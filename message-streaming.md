@@ -12,7 +12,7 @@
 5. account鉴权地址返回200，则授权通过；其他状态码，则授权失败。
 
 # account 子账号授权接口
-```
+```js
 地址 chathub/sdktoken/child
 方法 POST application/json
 HEADER X-AUTHORIZE: ...
@@ -34,7 +34,7 @@ HEADER X-AUTHORIZE: ...
 ```
 
 # account 鉴权接口
-```
+```js
 地址 host:port/account/customize/auth/path
 方法 POST  application/json
 传入参数
@@ -72,7 +72,7 @@ HEADER X-AUTHORIZE: ...
 
 可以在一个请求中同时进行批量sub/unsub。
 
-```
+```js
 {
    "actionType": "MESSAGESTREAMING",
    "actionBody": {
