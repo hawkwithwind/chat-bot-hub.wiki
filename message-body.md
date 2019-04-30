@@ -1,5 +1,5 @@
 # common header
-```
+```json
 {
   "fromUser": "wxid_...",
   "toUser": "wxid_...",
@@ -8,7 +8,7 @@
 ```
 
 # text message
-```
+```json
 {
   "fromUser": "wxid_...",
   "toUser": "wxid_...",
@@ -21,7 +21,7 @@
 ```
 
 # image message
-```
+```json
 {
    COMMON_HEADER,
    imageId: "..."
@@ -32,7 +32,7 @@
 ```
 
 # app message / mini-programs
-```
+```json
 {
    COMMON_HEADER,
    "content": {
