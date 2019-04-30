@@ -1,30 +1,35 @@
 # common header
-```json
+```js
 {
   "fromUser": "wxid_...",
   "toUser": "wxid_...",
-  "groupId": "wxid_..."  // for private msg, groupId == ""
+  "groupId": "wxid_..."  
 }
+
+** for private msg, groupId == ""
 ```
 
 # text message
-```json
+```js
 {
   "fromUser": "wxid_...",
   "toUser": "wxid_...",
   "groupId": "wxid_...",
   "content": "...",
-  "msgSource": {                      // for private msg, no msgSource block
-    "atUseList": ["wxid_...", ...]    // there maybe other fields in msgSource block, you can ignore those
+  "msgSource": {                      
+    "atUseList": ["wxid_...", ...]   
   }
 }
+
+** for private msg, no msgSource block
+   there maybe other fields in msgSource block, you can ignore those
 ```
 
 # image message
-```json
+```js,
 {
    COMMON_HEADER,
-   imageId: "..."
+   "imageId": "..."
 }
 
 ** consider: image base64 code direct send? or pull through http?
@@ -32,7 +37,7 @@
 ```
 
 # app message / mini-programs
-```json
+```js
 {
    COMMON_HEADER,
    "content": {
