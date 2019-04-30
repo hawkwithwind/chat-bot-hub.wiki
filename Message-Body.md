@@ -1,4 +1,4 @@
-# common header
+# Common header
 ```js
 {
   "fromUser": "wxid_...",
@@ -9,7 +9,7 @@
 ** for private msg, groupId == ""
 ```
 
-# text message
+# Text message
 ```js
 {
   "fromUser": "wxid_...",
@@ -25,7 +25,7 @@
    there maybe other fields in msgSource block, you can ignore those
 ```
 
-# image message
+# Image message
 ```js,
 {
    COMMON_HEADER,
@@ -36,7 +36,7 @@
              could put them to OSS
 ```
 
-# app message / mini-programs
+# App message / mini-programs
 ```js
 {
    COMMON_HEADER,
@@ -154,7 +154,7 @@
     }
 }
 ```
-# emoji
+# Emoji
 ```js
 {
   COMMON_HEADER,
