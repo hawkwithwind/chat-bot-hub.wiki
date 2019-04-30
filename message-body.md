@@ -154,4 +154,49 @@
     }
 }
 ```
-
+# emoji
+```js
+{
+  COMMON_HEADER,
+  "content" : {
+    "msg":{
+        "emoji":{
+            "$":{
+                "productid":"",
+                "cdnurl":"http://emoji.qpic.cn/wx_emoji/PCToaCh1fLx4mobsWu7KZYQKYZL7FBtZfQdd4iaejeRGGsO49r4nvMA/",
+                "height":"120",
+                "lensid":"",
+                "androidmd5":"5612df6c4522aaccf07fc028e8d40621",
+                "attachedtextcolor":"",
+                "thumburl":"",
+                "tousername":"10076249450@chatroom",
+                "externmd5":"8999a041ecbc3fb246005c4203c7ff04",
+                "s60v3len":"15153",
+                "s60v5md5":"5612df6c4522aaccf07fc028e8d40621",
+                "tpurl":"",
+                "type":"1",
+                "aeskey":"89411d5a6ef499c82e9dce22280b52af",
+                "tpauthkey":"",
+                "width":"108",
+                "encrypturl":"http://emoji.qpic.cn/wx_emoji/PCToaCh1fLx4mobsWu7KZYQKYZL7FBtZHCpkib6A7ZOeYFJLATuAVDg/",
+                "s60v3md5":"5612df6c4522aaccf07fc028e8d40621",
+                "designerid":"",
+                "externurl":"http://emoji.qpic.cn/wx_emoji/KicBJeH1w8p1uF2nlFYDdiaDOnoSbQfayuKvS0grXvthmkyEWmGk59hY5B55bsqIt8/",
+                "idbuffer":"media:0_0",
+                "androidlen":"15153",
+                "attachedtext":"",
+                "md5":"5612df6c4522aaccf07fc028e8d40621",
+                "s60v5len":"15153",
+                "fromusername":"ai916563759",
+                "len":"15153"
+            }
+        },
+        "gameext":{
+            "$":{
+                "content":"0",
+                "type":"0"
+            }
+        }
+    }
+}
+```
