@@ -103,7 +103,7 @@ HEADER X-AUTHORIZE: ...
      |    multi      |                                |    streaming tunnel {       |
      |  streaming    |                                |       bots: []              |
      |   servers     |                                |  }                          |
-     |               |                                |  <- go tunnel <- chathub    |
+     |               |                                |                             |
      +---------------+                                +-----------------------------+
              |
              v
