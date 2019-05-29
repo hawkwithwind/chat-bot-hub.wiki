@@ -228,3 +228,12 @@ const messageTypeMapping = {
 ```
 
 可参考 https://github.com/hawkwithwind/padchat-client/blob/master/libs/wxSocketMsgRouter.js
+
+# AppMsg type 
+```
+msg.appmsg.type 
+5: H5链接卡片
+33 或者 36: 小程序卡片  
+```
+
+可参考 https://github.com/hawkwithwind/padchat-client/blob/master/libs/wxSocketMsgRouter.js#L94
