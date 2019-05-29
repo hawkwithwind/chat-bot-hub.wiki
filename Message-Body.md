@@ -200,3 +200,31 @@
     }
 }
 ```
+
+# MTypes
+```js
+const messageTypeMapping = {
+  // 1 文字消息
+  text: 1,
+  // 2 联系人推送
+  contactPush: 2,
+  // 3 图片消息
+  image: 3,
+  // 37 好友请求消息
+  friendRequest: 37,
+  // 49 APP消息(文件 或者 链接 H5)
+  link: 49,
+  // 47 表情
+  emoji: 47,
+  // 2001 红包消息
+  redPacket: 2001,
+  // 2000 转账消息
+  transfer: 2000,
+  // 10000 群变更消息通知
+  groupPush: 10000,
+  // 10002 状态通知(群中为群变更消息、私信为撤回)
+  statusMessage: 10002,
+}
+```
+
+可参考 https://github.com/hawkwithwind/padchat-client/blob/master/libs/wxSocketMsgRouter.js
