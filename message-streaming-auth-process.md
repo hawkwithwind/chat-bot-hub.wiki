@@ -24,23 +24,8 @@ rpc StreamingCtrl (StreamingCtrlRequest) returns (OperationReply) {}
 
 StreamingCtrlRequest
 {
-   "actionType": "MESSAGESTREAMING",
-   "actionBody": {
-       "bots": [
-         {
-            "botId": "bot001",
-            "sub": {
-                "chatusers": [...],
-                "chatgroups": [...]
-            }, 
-            "unsub": {
-                "chatusers": [...],
-                "chatgroups": [...]
-            }
-         }, {
-            "botId": "bot002"
-         } ...
-       ]
-   }
+   "actionType": "SUBSCRIBE",
+   "resourceType": "MESSAGE",
+   "botId": "bot001"
 }
 ```
