@@ -44,7 +44,7 @@ HEADER X-AUTHORIZE: ...
           { 
               "botId": "bot001",
               "resourceType": "message", //message, moment
-              "actionType": "sub", // sub, unsub 对于授权，只需要验证sub
+              "actionType": "subscribe", // subscribe, unsubscribe 对于授权，只需要验证sub
               "chatusers": ["..."], //chatuser wxids
               "chatgroups": ["..."], //chatgroup wxids "...@chatroom"
            }, {
