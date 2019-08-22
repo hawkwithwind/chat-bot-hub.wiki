@@ -39,7 +39,20 @@ EventRequest {
 }
 ```
 
-1. chathub -> maneki
+1. maneki -> chathub
+```
+EventRequest {
+  eventType "SUBSCRIBE"
+  body "";
+  botClientId "";
+  botClientType "";
+  botId "botId001";
+  clientId "maneki_001";
+  clientType "maneki_client";
+}
+```
+
+2. chathub -> maneki
 ```
 EventReply {
   eventType "INITSTAGE";
@@ -52,7 +65,7 @@ EventReply {
 }
 ```
 
-2. maneki -> chathub
+3. maneki -> chathub
 ```
 EventRequest {
   eventType "INITSTAGE";
