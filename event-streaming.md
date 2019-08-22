@@ -1,3 +1,5 @@
+# Proto
+
 ```
 rpc EventStreamingTunnel (stream EventRequest) returns (stream EventReply) {}
 
@@ -21,4 +23,44 @@ message EventReply {
   string clientType = 7;
 }
 
+```
+
+# 交互流程
+0. maneki -> chathub
+```
+EventRequest {
+  eventType "REGISTER"
+  body "";
+  botClientId "";
+  botClientType "";
+  botId "";
+  clientId "maneki_001";
+  clientType "maneki_client";
+}
+```
+
+1. chathub -> maneki
+```
+EventReply {
+  eventType "INITSTAGE";
+  body "{ url: theurl/thepath, request: base64 }";
+  botClientId "c001-xxx";
+  botClientType "WECHATBOT";
+  botId "botId001";
+  clientId "maneki_001";
+  clientType = "maneki_client";
+}
+```
+
+2. maneki -> chathub
+```
+EventRequest {
+  eventType "INITSTAGE";
+  body "{ url: theurl/thepath, response: base64 }";
+  botClientId "c001-xxx";
+  botClientType "WECHATBOT";
+  botId "botId001";
+  clientId "maneki_001";
+  clientType = "maneki_client";
+}
 ```
